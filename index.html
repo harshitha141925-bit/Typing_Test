@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+
+<section id="loginPage" class="page">
+
+<div class="glass">
+
+<h1>Typing Speed Test</h1>
+
+<p>Login to continue</p>
+
+<input
+type="text"
+id="username"
+placeholder="Username">
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button onclick="login()">
+Login
+</button>
+
+<p id="loginError"></p>
+
+</div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="page hidden">
+
+<div class="glass">
+
+<h1>
+Welcome
+<span id="displayName"></span>
+👋
+</h1>
+
+<p>
+Improve your typing skills by taking a speed test.
+</p>
+
+<div class="dashboard-buttons">
+
+<button onclick="startTest(30)">
+30 Seconds
+</button>
+
+<button onclick="startTest(60)">
+60 Seconds
+</button>
+
+<button onclick="startTest(120)">
+120 Seconds
+</button>
+
+<button onclick="toggleTheme()">
+🌙 Dark / ☀ Light
+</button>
+
+<button class="logout"
+onclick="logout()">
+Logout
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TEST PAGE -->
+
+<section id="testPage" class="page hidden">
+
+<div class="glass test-card">
+
+<h2>Typing Test</h2>
+
+<div class="stats">
+
+<div>
+Time
+<br>
+<span id="time">
+60
+</span>s
+</div>
+
+<div>
+WPM
+<br>
+<span id="wpm">
+0
+</span>
+</div>
+
+<div>
+CPM
+<br>
+<span id="cpm">
+0
+</span>
+</div>
+
+<div>
+Accuracy
+<br>
+<span id="accuracy">
+100
+</span>%
+</div>
+
+<div>
+Mistakes
+<br>
+<span id="mistakes">
+0
+</span>
+</div>
+
+</div>
+
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+
+<div
+id="quote"
+class="quote">
+
+</div>
+
+
+<textarea
+id="input"
+placeholder="Start typing here...">
+</textarea>
+
+<div class="buttons">
+
+<button onclick="restartTest()">
+Restart
+</button>
+
+<button onclick="finishTest()">
+Finish Test
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RESULT PAGE -->
+
+<section id="resultPage" class="page hidden">
+
+<div class="glass">
+
+<h1>
+🎉 Congratulations
+</h1>
+
+<h2>
+Your Result
+</h2>
+
+<div class="result-grid">
+
+<div>
+WPM
+<h3 id="finalWpm">0</h3>
+</div>
+
+<div>
+CPM
+<h3 id="finalCpm">0</h3>
+</div>
+
+<div>
+Accuracy
+<h3 id="finalAccuracy">100%</h3>
+</div>
+
+<div>
+Mistakes
+<h3 id="finalMistakes">0</h3>
+</div>
+
+<div>
+High Score
+<h3 id="highScore">0</h3>
+</div>
+
+</div>
+
+<h2 id="rating">
+Excellent
+</h2>
+
+<div class="buttons">
+
+<button onclick="playAgain()">
+Play Again
+</button>
+
+<button onclick="goDashboard()">
+Dashboard
+</button>
+
+<button
+class="logout"
+onclick="logout()">
+Logout
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
